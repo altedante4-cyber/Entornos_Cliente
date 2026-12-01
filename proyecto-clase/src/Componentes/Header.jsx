@@ -8,7 +8,7 @@ export default function Header(){
                     <div>
                       <button><Link to="/inicio" >Inicio</Link></button>
                       
-                      <button><Link to="/Plan Semanal">Plan Semanal </Link></button>
+                      <button><Link to="/PlanSemanal">Plan Semanal </Link></button>
                      
                      <button><Link to="/RegistrarEjercicio">Registrar Ejercicio</Link></button>
 

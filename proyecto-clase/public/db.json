@@ -1,12 +1,187 @@
 {
-    "mensajes" :[
-            {"id" : 1 , "frases" :"https://i.pinimg.com/736x/e9/00/c6/e900c653b74a4c59c3faaf1f3215c1ab.jpg"}
-            ,{"id" : 2 , "frases" : "https://i.pinimg.com/736x/3c/68/52/3c685245ccd423f6a4d4d76c644452d1.jpg"}
-
-        ]
-,
-    "rutinasemanal" : [
-            {"dia":1 ,"toca" :"pecho,espalda"}
-    ]
-
+  "mensajes": [
+    {
+      "id": "1",
+      "frases": "https://i.pinimg.com/736x/e9/00/c6/e900c653b74a4c59c3faaf1f3215c1ab.jpg"
+    },
+    {
+      "id": "2",
+      "frases": "https://i.pinimg.com/736x/3c/68/52/3c685245ccd423f6a4d4d76c644452d1.jpg"
+    }
+  ],
+  "rutinasemanal": [
+    {
+      "dia": 1,
+      "toca": "pecho,espalda",
+      "id": "WByOdXlkzBA"
+    }
+  ],
+  "rutinadia": [
+    {
+      "dia": 3,
+      "toca": "pierna",
+      "id": "FZXo05en9tI"
+    },
+    {
+      "nombreejercicio": "fsa",
+      "serie": "23",
+      "repeticiones": "23",
+      "equipamiento": "mancuernas",
+      "id": "f-nn7V3Zu1g"
+    },
+    {
+      "nombreejercicio": "fsad",
+      "serie": "23",
+      "repeticiones": "23",
+      "equipamiento": "barra",
+      "id": "TC4VVynDaAE"
+    }
+  ],
+  "plansemanal": [
+    {
+      "dia": 1,
+      "toca": "pecho y espalda",
+      "ejercicios": [
+        {
+          "nombre": "press de banca plano",
+          "equipamiento": "barra, mancuernas"
+        },
+        {
+          "nombre": "press inclinado con mancuernas",
+          "equipamiento": "mancuernas"
+        },
+        {
+          "nombre": "jalon al pecho",
+          "equipamiento": "polea alta"
+        },
+        {
+          "nombre": "remo con barra",
+          "equipamiento": "barra, polea baja"
+        }
+      ],
+      "id": "mtDnDljngUk"
+    },
+    {
+      "dia": 2,
+      "toca": "piernas y gluteos",
+      "ejercicios": [
+        {
+          "nombre": "sentadilla libre",
+          "equipamiento": "barra"
+        },
+        {
+          "nombre": "prensa de piernas",
+          "equipamiento": "prensa de piernas"
+        },
+        {
+          "nombre": "peso muerto rumano",
+          "equipamiento": "barra"
+        },
+        {
+          "nombre": "curl femoral tumbado",
+          "equipamiento": "barra"
+        },
+        {
+          "nombre": "elevacion de talones",
+          "equipamiento": "plataforma"
+        }
+      ],
+      "id": "bvCefQktZ5s"
+    },
+    {
+      "dia": 3,
+      "toca": "hombros y brazos",
+      "ejercicios": [
+        {
+          "nombre": "press militar con mancuernas",
+          "equipamiento": "mancuernas"
+        },
+        {
+          "nombre": "elevaciones laterales",
+          "equipamiento": "mancuernas"
+        },
+        {
+          "nombre": "curl de biceps con barra",
+          "equipamiento": "barra"
+        },
+        {
+          "nombre": "extensiones de triceps en polea",
+          "equipamiento": "polea alta"
+        }
+      ],
+      "id": "mc_sblfsaSw"
+    },
+    {
+      "dia": 4,
+      "toca": "descanso activo o cardio",
+      "ejercicios": [
+        {
+          "nombre": "caminata inclinada 30 min",
+          "equipamiento": "maquina de caminata"
+        },
+        {
+          "nombre": "plancha abdominal",
+          "equipamiento": "nada"
+        },
+        {
+          "nombre": "estiramientos generales",
+          "equipamiento": "nada"
+        }
+      ],
+      "id": "ldkJrHoVrq4"
+    },
+    {
+      "dia": 5,
+      "toca": "torso completo (empuje y traccion)",
+      "ejercicios": [
+        {
+          "nombre": "aperturas en maquina",
+          "equipamiento": "maquina de aperturas"
+        },
+        {
+          "nombre": "remo en polea baja",
+          "equipamiento": "polea baja"
+        },
+        {
+          "nombre": "fondos en paralelas",
+          "equipamiento": "paralelas"
+        },
+        {
+          "nombre": "face pull",
+          "equipamiento": "polea alta"
+        }
+      ],
+      "id": "RzBWBhVIumM"
+    },
+    {
+      "dia": 6,
+      "toca": "piernas (enfoque posterior) y core",
+      "ejercicios": [
+        {
+          "nombre": "hip thrust",
+          "equipamiento": "barra, banco"
+        },
+        {
+          "nombre": "zancadas con mancuernas",
+          "equipamiento": "mancuernas"
+        },
+        {
+          "nombre": "extension de cuadriceps",
+          "equipamiento": "maquina de cuadriceps"
+        },
+        {
+          "nombre": "crunch en polea",
+          "equipamiento": "polea alta"
+        }
+      ],
+      "id": "EFz_XRFCEZY"
+    },
+    {
+      "dia": 7,
+      "toca": "descanso total",
+      "ejercicios": [],
+      "id": "OB84SGAuG2Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

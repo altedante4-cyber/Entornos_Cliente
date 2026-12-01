@@ -1,0 +1,128 @@
+{
+  "recepcion": [
+    {
+      "fecha": "2026-12-01",
+      "proveedor": "miki",
+      "transportista": "peredo",
+      "telefonotransportista": "4848484",
+      "telefonoprovedor": "488484",
+      "recibidopor": "michael",
+      "placacamion": "2095fjas",
+      "codigoboleta": "fkasdff923",
+      "producto": "chia",
+      "pesobruto": "20000",
+      "pesotara": "10000",
+      "pesoneto": "49040",
+      "tipodeactividad": "procesas ",
+      "numerotrabajadores": "3",
+      "nombretrabajadores": "miki,pereodommiguelang",
+      "pagototalporactividad": "2",
+      "pagoportrabajador": "4",
+      "id": 1
+    }
+  ],
+  "despacho": [
+    {
+      "nrodedespacho": "fasdf",
+      "fecha": "2026-12-01",
+      "hora": "19:49",
+      "cliente": "fads",
+      "chofer": "ni",
+      "licenciabrevet": "hfhgg",
+      "marca": "erer",
+      "placa": "233",
+      "forpeso": "",
+      "id": 1
+    },
+    {
+      "nrodedespacho": "fsa",
+      "fecha": "2026-12-16",
+      "hora": "",
+      "cliente": "mijael",
+      "chofer": "peredo",
+      "licenciabrevet": "aflsfakls",
+      "marca": "vovlo",
+      "placa": "fsaijof",
+      "forpeso": "",
+      "id": 2
+    },
+    {
+      "nrodedespacho": "fsad",
+      "fecha": "2026-12-21",
+      "hora": "22:52",
+      "cliente": "gfasgf",
+      "chofer": "gfhh",
+      "licenciabrevet": "hfdg",
+      "marca": "fasd",
+      "placa": "ghfag",
+      "forpeso": "",
+      "id": 3
+    },
+    {
+      "nrodedespacho": "fasd",
+      "fecha": "2026-12-01",
+      "hora": "19:57",
+      "cliente": "fasg",
+      "chofer": "hhfgsh",
+      "licenciabrevet": "ghfasdga",
+      "marca": "fasdf",
+      "placa": "yyrtyr",
+      "forpeso": "{\"subformulario\":{\"destino\":\"yhdfsh\",\"valordelquintal\":46,\"pesobruto\":\"4466\",\"pesotara\":\"78767\",\"pesoneto\":\"86867\",\"pesoliquido\":\"8456\",\"producto\":\"peredo\",\"propietario\":\"mikale\",\"calidad\":\"Primera\",\"lote\":\"asdfjlk5\",\"cantidadquintales\":\"90990\",\"sumarquintales\":\"84848\"}}",
+      "id": 4
+    },
+    {
+      "nrodedespacho": "fasd",
+      "fecha": "2026-12-01",
+      "hora": "23:23",
+      "cliente": "gsafdg",
+      "chofer": "gsgf",
+      "licenciabrevet": "asdf",
+      "marca": "fasd",
+      "placa": "hghg",
+      "forpeso": {
+        "subformulario": {
+          "destino": "hgh",
+          "valordelquintal": 46,
+          "pesobruto": "2324",
+          "pesotara": "242",
+          "pesoneto": "2424",
+          "pesoliquido": "2424",
+          "producto": "chia",
+          "propietario": "michael",
+          "calidad": "Primera",
+          "lote": "fjdsfaj234",
+          "cantidadquintales": "20",
+          "sumarquintales": "20+2020"
+        }
+      },
+      "id": 5
+    },
+    {
+      "nrodedespacho": "fasd",
+      "fecha": "2026-12-01",
+      "hora": "23:23",
+      "cliente": "gsafdg",
+      "chofer": "gsgf",
+      "licenciabrevet": "asdf",
+      "marca": "fasd",
+      "placa": "hghg",
+      "forpeso": {
+        "subformulario": {
+          "destino": "hgh",
+          "valordelquintal": 46,
+          "pesobruto": "2324",
+          "pesotara": "242",
+          "pesoneto": "2424",
+          "pesoliquido": "2424",
+          "producto": "poroto",
+          "propietario": "miki",
+          "calidad": "Primera",
+          "lote": "kljfdsa",
+          "cantidadquintales": "49",
+          "sumarquintales": "2002"
+        }
+      },
+      "id": 6
+    }
+  ]
+}

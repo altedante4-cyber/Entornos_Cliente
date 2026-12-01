@@ -1,0 +1,41 @@
+{
+  "videojuegos": [
+    {
+      "id": "1",
+      "titulo": "The Legend of Zelda",
+      "genero": "Aventura"
+    },
+    {
+      "id": "2",
+      "titulo": "God of War",
+      "genero": "Acción"
+    },
+    {
+      "titulo": "fasd",
+      "genero": "fsad",
+      "id": "8cYXiI_"
+    },
+    {
+      "titulo": "hhh",
+      "genero": "jj",
+      "id": "dLpwvKv"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "json-server",
+      "author": "typicode"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
