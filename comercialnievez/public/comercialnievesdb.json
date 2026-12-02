@@ -18,22 +18,10 @@
       "nombretrabajadores": "miki,pereodommiguelang",
       "pagototalporactividad": "2",
       "pagoportrabajador": "4",
-      "id": 1
+      "id": "1"
     }
   ],
   "despacho": [
-    {
-      "nrodedespacho": "fasdf",
-      "fecha": "2026-12-01",
-      "hora": "19:49",
-      "cliente": "fads",
-      "chofer": "ni",
-      "licenciabrevet": "hfhgg",
-      "marca": "erer",
-      "placa": "233",
-      "forpeso": "",
-      "id": 1
-    },
     {
       "nrodedespacho": "fsa",
       "fecha": "2026-12-16",
@@ -44,7 +32,7 @@
       "marca": "vovlo",
       "placa": "fsaijof",
       "forpeso": "",
-      "id": 2
+      "id": "2"
     },
     {
       "nrodedespacho": "fsad",
@@ -56,7 +44,7 @@
       "marca": "fasd",
       "placa": "ghfag",
       "forpeso": "",
-      "id": 3
+      "id": "3"
     },
     {
       "nrodedespacho": "fasd",
@@ -68,7 +56,7 @@
       "marca": "fasdf",
       "placa": "yyrtyr",
       "forpeso": "{\"subformulario\":{\"destino\":\"yhdfsh\",\"valordelquintal\":46,\"pesobruto\":\"4466\",\"pesotara\":\"78767\",\"pesoneto\":\"86867\",\"pesoliquido\":\"8456\",\"producto\":\"peredo\",\"propietario\":\"mikale\",\"calidad\":\"Primera\",\"lote\":\"asdfjlk5\",\"cantidadquintales\":\"90990\",\"sumarquintales\":\"84848\"}}",
-      "id": 4
+      "id": "4"
     },
     {
       "nrodedespacho": "fasd",
@@ -95,7 +83,7 @@
           "sumarquintales": "20+2020"
         }
       },
-      "id": 5
+      "id": "5"
     },
     {
       "nrodedespacho": "fasd",
@@ -122,7 +110,8 @@
           "sumarquintales": "2002"
         }
       },
-      "id": 6
+      "id": "6"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

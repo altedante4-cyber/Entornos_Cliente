@@ -8,6 +8,9 @@ export default function Panel(){
                         <button><Link to="/recepcion">Recepcion</Link></button>
                         <button><Link to="despacho">Despacho</Link></button>
                         <button><Link to="comprobantes">Comprobantes</Link></button>
+                        <button><Link to="/admin">Admin</Link></button>
+                        <button><Link to="/listarecepcion">ListaRecepcion</Link></button>
+
                 </div>
             
             </>
