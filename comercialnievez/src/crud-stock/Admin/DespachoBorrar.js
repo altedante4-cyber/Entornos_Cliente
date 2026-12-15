@@ -1,11 +1,8 @@
-// es js por que no hay mostrar nada  pero si deseamos editar pues tendremos que mostrar un html y necesitaria se un jsx
-
-import ServicioDespacho from "../Servicio/ServicioDespacho";
+import ServicioDespacho from "../../Servicio/ServicioDespacho";
 import Swal from "sweetalert2";
 
-const DespachoBorrar = (iddespacho, despacho, setdespacho) => {
- 
-Swal.fire({
+const DespachoBorrar = (iddespacho, despacho, setdespacho, cerrar) => {
+  Swal.fire({
     title: "¿Estás seguro?",
     text: "No podrás revertir esta acción",
     icon: "warning",
@@ -16,12 +13,15 @@ Swal.fire({
     cancelButtonText: "Cancelar",
   }).then((result) => {
     if (result.isConfirmed) {
-        ServicioDespacho.borrarDespacho(iddespacho)
+      ServicioDespacho.borrarDespacho(iddespacho)
         .then(() => {
-          Swal.fire("Despacho borrado correctamente");
-          console.log(iddespacho)
           const nuevoselementosdespachos = despacho.filter((a) => a.id !== iddespacho);
           setdespacho(nuevoselementosdespachos);
+
+          if (typeof cerrar === "function") {
+            cerrar(null);
+          }
+
           Swal.fire(
             "¡Eliminado!",
             "El elemento ha sido eliminado.",
@@ -29,11 +29,10 @@ Swal.fire({
           );
         })
         .catch(() => {
-          Swal.fire("ERROR, No se ha borrado la afición");
-        });           
+          Swal.fire("ERROR, No se ha borrado el despacho");
+        });
     }
   });
 };
 
 export default DespachoBorrar;
-
