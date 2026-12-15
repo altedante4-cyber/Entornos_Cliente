@@ -1,0 +1,29 @@
+{
+  "productos": [
+    {
+      "nombre": "chia",
+      "descripcion": "altacalidad",
+      "cantidad": "20",
+      "id": "rjSfFXkf8Cc"
+    },
+    {
+      "nombre": "maiz",
+      "descripcion": "muyaltacalidad",
+      "cantidad": "50",
+      "id": "O09fRxwplzc"
+    },
+    {
+      "nombre": "chia",
+      "descripcion": "gustar",
+      "cantidad": "20",
+      "id": "3_bvstks0qE"
+    },
+    {
+      "nombre": "chia ",
+      "descripcion": "buena",
+      "cantidad": "30",
+      "id": "zAKeTNTS5JI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -352,7 +352,11 @@ a {
 
 #root > table th {
   position: sticky;
-  top: 64px;
+  /* #root tiene 88px de padding-top y la barra superior fija mide 64px.
+     64 - 88 = -24px: así el header queda pegado justo debajo de la barra
+     y no se desplaza hacia abajo tapando la primera fila. (Sin esto, con
+     top: 64px, el header se coloca a 88 + 64 = 152px y se come la fila 1.) */
+  top: -24px;
   z-index: 2;
   border-bottom: 1px solid var(--border);
   padding: 12px 16px;
@@ -507,9 +511,8 @@ a {
     grid-column: 1;
   }
 
-  #root > table th {
-    top: 56px;
-  }
+  /* A 900px el padding de #root es 80px y la barra mide 56px: 56 - 80 = -24px,
+     el mismo valor que el estilo base, por eso no hace falta redefinirlo. */
 }
 
 @media (max-width: 640px) {

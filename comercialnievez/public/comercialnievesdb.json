@@ -1,4 +1,5 @@
 {
+  "$schema": "./node_modules/json-server/schema.json",
   "recepcion": [
     {
       "fecha": "2026-12-01",
@@ -99,66 +100,6 @@
       "pagototalporactividad": "3",
       "pagoportrabajador": "0",
       "id": 5
-    },
-    {
-      "fecha": "2026-12-13",
-      "proveedor": "mikipro",
-      "transportista": "peredo",
-      "telefonotransportista": "39090",
-      "telefonoprovedor": "2309",
-      "recibidopor": "belen",
-      "placacamion": "fjsakd20",
-      "codigoboleta": "3ijfdsa23",
-      "producto": "fds23",
-      "pesobruto": "3",
-      "pesotara": "20",
-      "pesoneto": "30",
-      "tipodeactividad": "cargada",
-      "numerotrabajadores": "3",
-      "nombretrabajadores": "miki",
-      "pagototalporactividad": "39",
-      "pagoportrabajador": "3",
-      "id": 6
-    },
-    {
-      "fecha": "2026-12-13",
-      "proveedor": "fads",
-      "transportista": "fdfd",
-      "telefonotransportista": "2323",
-      "telefonoprovedor": "23323",
-      "recibidopor": "fsd",
-      "placacamion": "fasd23",
-      "codigoboleta": "fasd23",
-      "producto": "chia",
-      "pesobruto": "30",
-      "pesotara": "30",
-      "pesoneto": "3",
-      "tipodeactividad": "cargada",
-      "numerotrabajadores": "3",
-      "nombretrabajadores": "fasdfsa",
-      "pagototalporactividad": "23",
-      "pagoportrabajador": "3",
-      "id": 7
-    },
-    {
-      "fecha": "2026-12-13",
-      "proveedor": "mikiprofer",
-      "transportista": "fds",
-      "telefonotransportista": "afds",
-      "telefonoprovedor": "fadsf",
-      "recibidopor": "fas",
-      "placacamion": "fasd",
-      "codigoboleta": "fdsf",
-      "producto": "fdsf",
-      "pesobruto": "3",
-      "pesotara": "32",
-      "pesoneto": "3",
-      "tipodeactividad": "fsad",
-      "numerotrabajadores": "3",
-      "nombretrabajadores": "fads32",
-      "pagototalporactividad": "3",
-      "pagoportrabajador": "3",
-      "id": 8
     }
   ],
   "despacho": [
@@ -261,7 +202,7 @@
       "metodo_pago": "23fs",
       "numero_documento": "fasdf",
       "saldos": "23",
-      "id": 1
+      "id": "1"
     },
     {
       "numero_comprobante": "perdo",
@@ -278,7 +219,7 @@
       "metodo_pago": "",
       "numero_documento": "90",
       "saldos": "09",
-      "id": 2
+      "id": "2"
     },
     {
       "numero_comprobante": "mikidelatower",
@@ -295,7 +236,7 @@
       "metodo_pago": "",
       "numero_documento": "",
       "saldos": "",
-      "id": 3
+      "id": "3"
     },
     {
       "numero_comprobante": "",
@@ -312,7 +253,7 @@
       "metodo_pago": "",
       "numero_documento": "",
       "saldos": "",
-      "id": 4
+      "id": "4"
     },
     {
       "numero_comprobante": "",
@@ -329,8 +270,24 @@
       "metodo_pago": "",
       "numero_documento": "",
       "saldos": "",
-      "id": 5
+      "id": "5"
+    },
+    {
+      "numero_comprobante": "",
+      "fecha": "",
+      "pagado_a": "",
+      "ci_pagado_a": "",
+      "concepto": "",
+      "responsable_de_pago": "",
+      "ci_responsable": "",
+      "valor_total": "",
+      "moneda": "",
+      "tipo_cambio": "",
+      "suma_en_letra": "",
+      "metodo_pago": "",
+      "numero_documento": "",
+      "saldos": "",
+      "id": "_M-KXI4"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }

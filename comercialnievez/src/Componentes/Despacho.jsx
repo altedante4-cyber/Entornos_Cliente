@@ -155,6 +155,18 @@ const handleChangeformulario=(e) => {
              nuevoSubformulario.pesoliquido = parseFloat((pesoBruto - pesoNeto).toFixed(2));
         }
 
+        // calcular total quintalar
+
+        if(name === 'sumarquintales' ){
+            const  arraysumar = nuevoSubformulario.sumarquintales.trim().split("+") || 0;
+            let total = 0 ;
+
+            for(const a  of arraysumar ){
+                 total += parseFloat(a);
+            }
+            nuevoSubformulario.cantidadquintales =total; 
+
+        }
         setsubformulario(nuevoSubformulario);
     }
 
@@ -196,19 +208,6 @@ const handleChangeformulario=(e) => {
 function agregarformulario(e) {
   e.preventDefault();
 
-  // Validar campos del formulario principal
-  const errores = validarFormulario();
-
-  if (errores.length > 0) {
-    Swal.fire({
-        title: 'Errores de Validación',
-        html: errores.map(err => `<div style="text-align: left; margin: 5px 0;">• ${err}</div>`).join(''),
-        icon: 'error',
-        confirmButtonColor: '#3085d6',
-        confirmButtonText: 'Aceptar'
-    });
-    return;
-  }
 
   // Validar que haya al menos un elemento en el carrito
   if (carritotemp.length === 0) {

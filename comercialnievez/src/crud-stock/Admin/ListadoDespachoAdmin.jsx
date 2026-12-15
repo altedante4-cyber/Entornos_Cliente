@@ -1,17 +1,22 @@
 import React, { useState, useEffect } from 'react';
-import ServicioDespacho from '../../Servicio/ServicioDespacho.js';
-import Swal from 'sweetalert2';
 import DespachoBorrar from './DespachoBorrar.js'
 import ListadoConsulta from './ListadoConsulta.jsx'
 import ListadoDespachoModificar from './ListadoDespachoModificar.jsx';
 
-export default function ListadoDespachoAdmin({despacho ,setdespacho  }) {
+export default function ListadoDespachoAdmin({ despacho = [], setdespacho, recargar }) {
     // 1. Crea un estado para guardar el ID seleccionado (empieza en null)
     const [idSeleccionado, setIdSeleccionado] = useState(null);
     const [idmodificarelemento , setmodificarelemento ] = useState(null);
-   
+    const [cargando, setCargando] = useState(Boolean(recargar));
 
-   function eliminarDespacho(iddespacho) {
+    // Refresca la lista al entrar en la vista de Admin.
+    // IMPORTANTE: nunca llamar a recargar() directamente en el render,
+    // porque cambia el estado y provoca un bucle infinito.
+    useEffect(() => {
+        if(recargar) recargar()
+    }, [recargar]);
+
+    function eliminarDespacho(iddespacho) {
   DespachoBorrar(iddespacho, despacho, setdespacho);
 }
     function modificarDespacho(idmodificar){
@@ -23,8 +28,15 @@ export default function ListadoDespachoAdmin({despacho ,setdespacho  }) {
     }
 
     return (
-        <>
-            {despacho.length === 0 ? (
+       
+     <>
+            <button type="button" onClick={() => recargar && recargar()}>
+                Recargar lista
+            </button>
+
+            {cargando && despacho.length === 0 ? (
+                <p>Cargando despachos...</p>
+            ) : despacho.length === 0 ? (
                 <p>No hay elementos para editar</p>
             ) : (
                 <table>

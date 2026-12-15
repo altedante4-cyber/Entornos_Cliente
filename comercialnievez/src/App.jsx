@@ -7,7 +7,7 @@ import ListadoDespacho from "./crud-stock/ListadoDespacho";
 import ListadoRecepcion from "./crud-stock/ListadoRecepcion";
 import Comprobantes from "./Componentes/Comprobantes";
 import ListarComprobantes from "./crud-stock/LIstarComprobantes";
-import { useState , useEffect } from "react";
+import { useState , useEffect , useCallback } from "react";
 import ServicioRecepcion from "./Servicio/ServicioRecepcion";
 import Swal from "sweetalert2";
 import ServicioDespacho from "./Servicio/ServicioDespacho";
@@ -18,14 +18,24 @@ export default function App(){
        const [listarecepcion , setlistadorecepcion ] = useState([]) 
 
     const [despacho, setDespacho] = useState([]);
-    
-    function volveracargardespacho(){
-        ServicioDespacho.getAllDespacho()
+
+    // useCallback para que la función sea estable y se pueda usar
+    // como dependencia en el useEffect de los componentes hijos.
+    const volveracargardespacho = useCallback(() => {
+        return ServicioDespacho.getAllDespacho()
             .then((respuesta) => {
-                setDespacho(respuesta.data);
+                setDespacho(Array.isArray(respuesta.data) ? respuesta.data : []);
+                return respuesta.data;
             })
-            
-    }
+            .catch((error) => {
+                console.error("Error al cargar los despachos:", error);
+                Swal.fire({
+                    title: "¿Tienes Internet?",
+                    text: "No consigo descargar los despachos :(",
+                    icon: "question"
+                });
+            });
+    }, []);
      useEffect(() => {
                     ServicioRecepcion.getAll()
                         .then((respuesta) => {
@@ -45,18 +55,8 @@ export default function App(){
             },[]) /// con esto le decimos que solo lo ejecute una ves si no ponemos eso se hac unbucle infiino 
 
              useEffect(() => {
-        ServicioDespacho.getAllDespacho()
-            .then((respuesta) => {
-                setDespacho(respuesta.data);
-            })
-            .catch(() => {
-                Swal.fire({
-                    title: "¿Tienes Internet?",
-                    text: "No consigo descargar las aficiones :(",
-                    icon: "question"
-                });
-            });
-    }, []);
+        volveracargardespacho();
+    }, [volveracargardespacho]);
       return (
 
         <>
@@ -68,7 +68,10 @@ export default function App(){
            <Route path="/inicio" element={<Inicio></Inicio>}></Route> 
            <Route path="/admin" element={
             <>
-                <ListadoDespachoAdmin despacho={despacho} setdespacho={setDespacho} ></ListadoDespachoAdmin>
+                <><h1>ListadoDespacho</h1></>
+                <ListadoDespachoAdmin despacho={despacho} setdespacho={setDespacho} recargar={volveracargardespacho} ></ListadoDespachoAdmin>
+                <><h1>ListadoRecepcion</h1></>
+             
                 <ListadoRecepcionAdmin listarecepcion={listarecepcion} setlistadorecepcion={setlistadorecepcion}></ListadoRecepcionAdmin>
             </>
 
@@ -85,9 +88,9 @@ export default function App(){
 }></Route>
 <Route path="/despacho" element={
   <>
-  <Despacho alGuardar={()  => volveracargardespacho()} ></Despacho>
+  <Despacho alGuardar={volveracargardespacho} ></Despacho>
 
-  <ListadoDespacho despacho={despacho} setdespacho={despacho} alGuardar={()  => volveracargardespacho()}></ListadoDespacho>
+  <ListadoDespacho despacho={despacho} setdespacho={setDespacho}></ListadoDespacho>
   </>
   }></Route> 
 

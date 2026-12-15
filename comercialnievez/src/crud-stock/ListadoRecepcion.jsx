@@ -20,7 +20,6 @@ export default function ListadoRecepcion({listarecepcion , setlistadorecepcion})
                                                     <th>producto</th>
                                                     <th>recibidopor</th>
                                                     <th>placacamion</th>
-                                                    <th>Editar</th>
                                                 </tr>
                                             </thead>
                                            
