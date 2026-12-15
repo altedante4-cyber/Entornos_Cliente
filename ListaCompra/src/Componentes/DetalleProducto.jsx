@@ -9,14 +9,19 @@ export default function DetalleProducto({ listaproductos }) {
   return (
     <>
       {elemento ? (
-        <div>
+        <div className="card detalle">
           <h3>{elemento.nombre}</h3>
+          <div className="fila"><span>ID</span><span>{elemento.id}</span></div>
+          <div className="fila"><span>Descripcion</span><span>{elemento.descripcion}</span></div>
+          <div className="fila"><span>Cantidad</span><span>{elemento.cantidad}</span></div>
+          <div className="fila"><span>Estado</span><span>{elemento.estado}</span></div>
+
         </div>
       ) : (
-        <p>No hay detalles sobre ese elemento</p>
+        <p className="lista-vacia">No hay detalles sobre ese elemento</p>
       )}
 
-      <Link to="/">Volver</Link>
+      <Link className="cerrar" to="/">Cerrar</Link>
     </>
   );
 }

@@ -8,6 +8,7 @@ export default function FormularioProducto({onActualisar}){
             nombre: '',
             descripcion : '',
             cantidad : '',
+            estado : 'pendiente',
 
     })
 
@@ -38,12 +39,12 @@ export default function FormularioProducto({onActualisar}){
     return (
 
         <>
-            <form onSubmit={guardarFormulario}>
+            <form className="card form-producto" onSubmit={guardarFormulario}>
                 <label>Nombre del Producto <input type="text" name="nombre"  value={formulario.nombre} onChange={agregarproductoFormulario}  /> </label>
                 <label>Descripcion <input type="text" name="descripcion"  value={formulario.descripcion} onChange={agregarproductoFormulario} /></label>
                 <label>Cantidad <input type="text" name="cantidad"  value={formulario.cantidad} onChange={agregarproductoFormulario} /> </label>
                 
-                <button> Enviar </button>
+                <button className="btn btn-primary"> Enviar </button>
                 </form>    
             
             </>

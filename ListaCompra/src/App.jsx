@@ -1,9 +1,11 @@
 import React, { act, useEffect, useState } from "react";
+import "./App.css";
 import FormularioProducto from "./Componentes/FormularioProducto";
 import AgregarProducto from "./Componentes/Service/AgregarProducto";
 import ListaProductos from "./Componentes/ListaProductos";
 import { Route ,Routes } from "react-router";
 import DetalleProducto from "./Componentes/DetalleProducto";
+import ItemProducto from "./Componentes/ItemProducto";
 export default function App(){
     
   const   [listaproductos , setlistaproductos  ] = useState([])
@@ -28,7 +30,10 @@ export default function App(){
 
 
   return (
-    <>
+<>
+  <div className="app">
+  <ItemProducto listaproductositem={listaproductos}></ItemProducto>
+
     <Routes>
     
         <Route path="/" element={ <FormularioProducto onActualisar={actulisarListarCompra}></FormularioProducto>}></Route>
@@ -39,6 +44,8 @@ export default function App(){
         <Route path="/detalles/:id" element={<DetalleProducto listaproductos={listaproductos}  ></DetalleProducto>}></Route>
 
     </Routes>
-    </>
+  </div>
+</>
+
   )
 }
