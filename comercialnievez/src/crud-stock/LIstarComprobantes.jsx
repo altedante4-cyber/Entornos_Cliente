@@ -57,15 +57,7 @@ export default function ListarComprobantes(){
                 <td>{item.metodo_pago}</td>
                 <td>{item.numero_documento}</td>
                 <td>{item.saldos}</td>
-                <td>
-                    <button>Consultar</button>
-                </td>
-                  <td>
-                    <button>Editar</button>
-                </td>
-                  <td>
-                    <button>Eliminar</button>
-                </td>
+                
               </tr>
             ))}
           </tbody>

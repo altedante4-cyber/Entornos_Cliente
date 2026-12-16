@@ -14,9 +14,24 @@ import ServicioDespacho from "./Servicio/ServicioDespacho";
 import Inicio from './Componentes/Inicio'
 import ListadoDespachoAdmin from './crud-stock/Admin/ListadoDespachoAdmin'
 import ListadoRecepcionAdmin from './crud-stock/Admin/ListadoRecepcionAdmin'
+import ServicioComprobantes from "./Servicio/ServicioComprobantes";
+import ListarComprobanteAdmin from "./crud-stock/Admin/ListadoComprobanteAdmin";
 export default function App(){
        const [listarecepcion , setlistadorecepcion ] = useState([]) 
 
+            const [obtenerdatos , setobtenerdatos ] = useState([])
+       
+            useEffect(() => {
+                   ServicioComprobantes.getComprobantes()
+                           .then((respuesta) => {
+                                    setobtenerdatos(respuesta.data)
+       
+                           }).catch((error) => {
+                                   console.log(error);
+                           })
+               }
+               ,[]
+           )
     const [despacho, setDespacho] = useState([]);
 
     // useCallback para que la función sea estable y se pueda usar
@@ -57,6 +72,13 @@ export default function App(){
              useEffect(() => {
         volveracargardespacho();
     }, [volveracargardespacho]);
+
+    function volveracargarcomprobantes(){
+         ServicioComprobantes.getComprobantes().then((respuesta) => setobtenerdatos(respuesta.data))
+    }
+    useEffect(() => {
+        volveracargarcomprobantes()
+    },[volveracargarcomprobantes])
       return (
 
         <>
@@ -73,6 +95,8 @@ export default function App(){
                 <><h1>ListadoRecepcion</h1></>
              
                 <ListadoRecepcionAdmin listarecepcion={listarecepcion} setlistadorecepcion={setlistadorecepcion}></ListadoRecepcionAdmin>
+                <h1>Listado Comprobantes</h1>
+                <ListarComprobanteAdmin obtenerdatos={obtenerdatos} setobtenerdatos={setobtenerdatos} recargar={volveracargarcomprobantes}></ListarComprobanteAdmin>
             </>
 
             }></Route> 

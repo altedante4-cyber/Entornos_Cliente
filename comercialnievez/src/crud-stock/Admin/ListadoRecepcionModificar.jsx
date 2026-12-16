@@ -158,8 +158,8 @@ export default function ListadoRecepcionModificar({idmodificar , recepcion , mod
                         Object.entries(modificadoelementos).map(([clave , valor]) => {
                                         ServicioRecepcion.actualisarcampos(clave,valor);
                         })
-
                         Swal.fire("Guardado","se ha modificado correctamente los elementos ", "success");
+
                         actualisarcambios()
                         modificarrecepcion(null)
 
