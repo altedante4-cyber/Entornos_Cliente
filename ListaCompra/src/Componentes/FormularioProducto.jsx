@@ -1,5 +1,5 @@
 import React, { useState  } from "react";
-import { useNavigate } from "react-router";
+import { useNavigate } from "react-router   ";
 import AgregarProducto from "./Service/AgregarProducto";
 
 export default function FormularioProducto({onActualisar}){
@@ -8,7 +8,6 @@ export default function FormularioProducto({onActualisar}){
             nombre: '',
             descripcion : '',
             cantidad : '',
-            estado : 'pendiente',
 
     })
 
@@ -39,12 +38,12 @@ export default function FormularioProducto({onActualisar}){
     return (
 
         <>
-            <form className="card form-producto" onSubmit={guardarFormulario}>
+            <form onSubmit={guardarFormulario}>
                 <label>Nombre del Producto <input type="text" name="nombre"  value={formulario.nombre} onChange={agregarproductoFormulario}  /> </label>
                 <label>Descripcion <input type="text" name="descripcion"  value={formulario.descripcion} onChange={agregarproductoFormulario} /></label>
                 <label>Cantidad <input type="text" name="cantidad"  value={formulario.cantidad} onChange={agregarproductoFormulario} /> </label>
                 
-                <button className="btn btn-primary"> Enviar </button>
+                <button> Enviar </button>
                 </form>    
             
             </>
